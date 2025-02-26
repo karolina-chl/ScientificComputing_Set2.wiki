@@ -1,0 +1,5 @@
+- use functions 
+- name the file "experiments" not "main"
+- scripts file where we put experiments 
+- src for source code 
+- do code review for each others pull request 
