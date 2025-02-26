@@ -1,0 +1,2 @@
+- To implement boundary conditions, we add additional columns on the right and on the left that are copies of the left and right columns, respectively. 
+- Indexing: top-left is (0,0) and bottom-right is (N,N)
